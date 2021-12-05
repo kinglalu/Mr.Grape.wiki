@@ -12,7 +12,7 @@ In `/config.lua`:
 - Replace `wolfram-key` with your WolframAlpha API key from https://products.wolframalpha.com/api
 - Replace `bot-token` with your Discord bot token from https://discord.com/developers/applications
 
-# Running the bot
+# Running
 
 1. Enter the repository in command prompt
 2. Start the bot: `luvit main`
