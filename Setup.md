@@ -1,6 +1,7 @@
 # Requirements
 
 - [Luvit](https://luvit.io/install.html) (Add to your path/bin)
+- SQLite3 (for Linux hosts): `sudo apt install sqlite3 libsqlite3-dev`
 
 # Setup
 
