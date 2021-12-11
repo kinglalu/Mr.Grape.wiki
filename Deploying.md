@@ -1,1 +1,1 @@
-Deploy on a server is the same process as hosting. Go to [[Hosting]].
+Deploying on a server is the same process as hosting. Go to [[Hosting]].
