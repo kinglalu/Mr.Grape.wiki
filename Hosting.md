@@ -39,3 +39,4 @@ In `/config.lua`:
 
 1. Enter the repository in command prompt
 2. Start the bot: `luvit main`
+3. If you have [pm2](https://www.npmjs.com/package/pm2), then do `pm2 start grape.sh`
